@@ -1,3 +1,4 @@
+
 # Offline File Transfer
 
 A lightweight Python-based HTTP server designed to improve workplace efficiency by transferring files, software packages, drivers, and configuration files between machines without requiring or dependency on internet connection.
@@ -8,6 +9,7 @@ A lightweight Python-based HTTP server designed to improve workplace efficiency 
 - Share drivers, scripts, and software updates.
 - Reduce dependency on USB drives and cloud storage.
 - Improve IT deployment and maintenance efficiency.
+
 
 ## Usage
 
@@ -28,6 +30,8 @@ A lightweight Python-based HTTP server designed to improve workplace efficiency 
    `http://HOST_IP:8080`
 
 7. Press `Ctrl+C` to stop the server.
+
+<img width="1204" height="629" alt="Screenshot 2026-12-30 at 14 29 27" src="https://github.com/user-attachments/assets/5154676c-d76d-4352-ba00-55cc2050aff6" />
 
 ## Requirements
 
